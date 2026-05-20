@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>GANK Outdoor</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+
+<div id="loading">
+
+<h1>GANK Outdoor</h1>
+
+</div>
+
+
+
+
+<nav>
+
+<div class="logo">
+
+⛰ GANK Outdoor
+
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#produk">Produk</a></li>
+
+<li><a href="#keunggulan">Keunggulan</a></li>
+
+<li><a href="#booking">Booking</a></li>
+
+<li><a href="#kontak">Kontak</a></li>
+
+</ul>
+
+<div class="nav-right">
+
+<button id="mode">
+
+🌙
+
+</button>
+
+<div class="cart">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="jumlah">0</span>
+
+</div>
+
+</div>
+
+</nav>
+
+
+
+
+
+<section class="hero" id="home">
+    
+
+<div class="overlay">
+
+
+
+
+<div class="overlay">
+
+<h1>
+
+Adventure Starts Here
+
+</h1>
+
+<p>
+
+Sewa alat gunung lengkap dan terpercaya
+
+</p>
+
+<button onclick="scrollProduk()">
+
+Lihat Produk
+
+</button>
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section id="produk">
+
+<h2>Produk Kami</h2>
+
+<div class="container">
+
+
+<div class="card">
+
+<img src="matras.jpg">
+
+<h3>Matras</h3>
+
+<p>Rp10.000</p>
+
+<button onclick="tambah(10000)">
+Tambah
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="carrier.jpg">
+
+<h3>Carrier</h3>
+
+<p>Rp25.000</p>
+
+<button onclick="tambah(25000)">
+Tambah
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="tenda.jpg">
+
+<h3>Tenda</h3>
+
+<p>Rp35.000</p>
+
+<button onclick="tambah(35000)">
+Tambah
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="sepatu.jpg">
+
+<h3>Sepatu</h3>
+
+<p>Rp20.000</p>
+
+<button onclick="tambah(20000)">
+Tambah
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="sleeping.jpg.jpg">
+
+<h3>Sleeping Bag</h3>
+
+<p>Rp15.000</p>
+
+<button onclick="tambah(15000)">
+Tambah
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="kompor.jpg">
+
+<h3>Kompor</h3>
+
+<p>Rp10.000</p>
+
+<button onclick="tambah(10000)">
+Tambah
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="trrrekking.jpg">
+
+<h3>Trekking Pole</h3>
+
+<p>Rp10.000</p>
+
+<button onclick="tambah(10000)">
+Tambah
+</button>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<section id="keunggulan">
+
+<h2>Kenapa Harus GANK Outdoor?</h2>
+
+<div class="why-container">
+
+<div class="why-box">
+
+🔥 Alat Bersih & Wangi
+
+</div>
+
+<div class="why-box">
+
+⛰ Produk Lengkap
+
+</div>
+
+<div class="why-box">
+
+💰 Harga Terjangkau
+
+</div>
+
+<div class="why-box">
+
+⚡ Fast Response
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<section id="payment">
+
+<h2>Metode Pembayaran</h2>
+
+<div class="payment-box">
+
+<div class="pay">
+
+🏦 BCA
+
+</div>
+
+<div class="pay">
+
+🏦 BNI
+
+</div>
+
+<div class="pay">
+
+🏦 Mandiri
+
+</div>
+
+<div class="pay">
+
+📱 QRIS
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="booking">
+
+<h2>Checkout</h2>
+
+<form class="booking-form">
+
+<input type="text"
+placeholder="Nama Lengkap">
+
+<input type="text"
+placeholder="Nomor HP">
+
+<select>
+
+<option>
+
+Pilih Pembayaran
+
+</option>
+
+<option>
+
+BCA
+
+</option>
+
+<option>
+
+BNI
+
+</option>
+
+<option>
+
+Mandiri
+
+</option>
+
+<option>
+
+QRIS
+
+</option>
+
+</select>
+
+<h3>
+
+Total:
+Rp <span id="total">0</span>
+
+</h3>
+
+<button type="submit">
+
+Checkout
+
+</button>
+
+</form>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="admin">
+
+<h2>Login Admin</h2>
+
+<div class="admin-box">
+
+<input type="text"
+id="adminuser"
+placeholder="Username">
+
+<input type="password"
+id="adminpass"
+placeholder="Password">
+
+<button onclick="loginAdmin()">
+
+Login
+
+</button>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="ulasan">
+
+<h2>Ulasan Pelanggan</h2>
+
+<div class="review-box">
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Alat lengkap dan bersih"
+
+</p>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Pelayanan cepat"
+
+</p>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Carrier nyaman dipakai"
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="kontak">
+
+<h2>Kontak</h2>
+
+<p>📍 Bogor</p>
+
+<p>📞 08123456789</p>
+
+<p>✉ gankoutdoor@gmail.com</p>
+
+</section>
+
+
+
+
+
+
+<div id="popup">
+
+<div class="popup-content">
+
+<h2>
+
+Pesanan Berhasil!
+
+</h2>
+
+<button onclick="closePopup()">
+
+Tutup
+
+</button>
+
+</div>
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
